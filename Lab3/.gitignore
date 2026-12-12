@@ -1,0 +1,7 @@
+# Virtual environment
+.venv/
+
+# Model checkpoints (too large for GitHub's 100MB limit)
+checkpoints/
+*.pt
+*.pth
