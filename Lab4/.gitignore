@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Large model checkpoints, cached datasets, and local tracker runs
+checkpoints/
+data/
+runs/
+wandb/
+*.pt
+*.pth
+*.safetensors

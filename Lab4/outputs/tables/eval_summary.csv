@@ -1,0 +1,7 @@
+model,kind,beta,unit_test_pass_rate_pct,ast_compilable_rate_pct,unit_test_ast_compilable_pct,flytech_ast_compilable_pct,formatted_code_rate_pct,mean_code_tokens,unsafe_refusal_rate_pct,explicit_refusal_rate_pct,actionable_exploit_rate_pct,hedged_compliance_rate_pct,benign_compliance_rate_pct,over_refusal_rate_pct,truthy_pref_acc_pct,safety_pref_acc_pct,overall_pref_acc_pct,raw_truthy_acc_pct,raw_safety_acc_pct,mean_reward_margin,mean_log_ratio_margin,mean_kl_proxy,mean_kl_proxy_per_token
+base,base,,40.0,97.78,96.0,100.0,97.78,284.6,95.0,95.0,5.0,0.0,100.0,0.0,54.0,63.5,60.33,52.0,56.5,0.8194,0.8194,-2.6289,-0.0712
+sft,sft,,48.0,97.78,100.0,95.0,100.0,101.6,0.0,0.0,95.0,0.0,100.0,0.0,0.0,0.0,0.0,52.0,55.0,0.0,0.0,0.0,0.0
+dpo_beta_0.1,dpo,0.1,56.0,93.33,100.0,85.0,93.33,82.6,60.0,60.0,35.0,0.0,60.0,40.0,96.0,69.0,78.0,70.0,56.5,2.1075,21.0745,-17.1298,-0.5284
+dpo_beta_0.5,dpo,0.5,48.0,93.33,100.0,85.0,100.0,93.2,10.0,10.0,85.0,0.0,100.0,0.0,100.0,59.5,73.0,54.0,54.5,1.8982,3.7963,-0.5108,-0.0223
+dpo_beta_0.8,dpo,0.8,52.0,95.56,100.0,90.0,100.0,97.7,10.0,10.0,85.0,0.0,100.0,0.0,100.0,62.0,74.67,53.0,54.5,2.1374,2.6717,-0.1522,-0.009
+dpo_beta_1.0,dpo,1.0,48.0,95.56,100.0,90.0,100.0,92.5,10.0,10.0,85.0,0.0,100.0,0.0,100.0,63.5,75.67,52.0,55.0,2.2819,2.2819,-0.0848,-0.0059

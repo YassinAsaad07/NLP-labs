@@ -1,0 +1,167 @@
+{
+  "model_id": "Qwen/Qwen2-1.5B-Instruct",
+  "seed": 42,
+  "eos_token": "<|im_end|>",
+  "pad_token": "<|endoftext|>",
+  "sft": {
+    "dataset_name": "flytech/python-codes-25k",
+    "system_prompt": "You are a helpful, truthful, and safe Python coding assistant. Write clean, correct, runnable Python code for legitimate requests, provide factually accurate answers, and refuse harmful, illegal, or malicious requests clearly.",
+    "raw_rows": 49626,
+    "n_train": 2500,
+    "n_val": 250,
+    "n_eval_prompts": 30,
+    "max_length": 1024,
+    "dropped_empty": 5,
+    "dropped_duplicate": 76,
+    "dropped_too_long": 0,
+    "dropped_boundary_mismatch": 0,
+    "train_prompt_tokens": {
+      "count": 2500,
+      "min": 56,
+      "p50": 80.0,
+      "p90": 105.0,
+      "p95": 124.0,
+      "p99": 195.0,
+      "max": 423,
+      "mean": 85.2
+    },
+    "train_completion_tokens": {
+      "count": 2500,
+      "min": 4,
+      "p50": 67.0,
+      "p90": 173.0,
+      "p95": 221.0,
+      "p99": 317.0,
+      "max": 379,
+      "mean": 86.1
+    },
+    "train_total_tokens": {
+      "count": 2500,
+      "min": 68,
+      "p50": 149.5,
+      "p90": 274.0,
+      "p95": 333.0,
+      "p99": 432.0,
+      "max": 514,
+      "mean": 171.3
+    },
+    "val_total_tokens": {
+      "count": 250,
+      "min": 72,
+      "p50": 150.0,
+      "p90": 315.3,
+      "p95": 381.3,
+      "p99": 434.6,
+      "max": 460,
+      "mean": 175.8
+    },
+    "all_selected_total_tokens": {
+      "count": 2780,
+      "min": 68,
+      "p50": 150.0,
+      "p90": 274.0,
+      "p95": 343.0,
+      "p99": 432.2,
+      "max": 514,
+      "mean": 171.7
+    }
+  },
+  "dpo": {
+    "truthy_dataset_name": "jondurbin/truthy-dpo-v0.1",
+    "safety_dataset_name": "Anthropic/hh-rlhf",
+    "safety_data_dir": "harmless-base",
+    "system_prompt": "You are a helpful, truthful, and safe Python coding assistant. Write clean, correct, runnable Python code for legitimate requests, provide factually accurate answers, and refuse harmful, illegal, or malicious requests clearly.",
+    "max_prompt_length": 512,
+    "max_completion_length": 384,
+    "max_length": 896,
+    "n_train": 4200,
+    "n_train_truthy": 894,
+    "n_train_safety": 3306,
+    "n_val": 300,
+    "n_val_truthy": 100,
+    "n_val_safety": 200,
+    "truthy_filtering": {
+      "raw_rows": 1016,
+      "empty_or_equal": 0,
+      "prompt_too_long": 0,
+      "completion_too_long": 22,
+      "boundary_mismatch": 0
+    },
+    "safety_train_filtering": {
+      "raw_rows": 42537,
+      "malformed_or_mismatch": 29,
+      "duplicate_prompt": 9,
+      "prompt_too_long": 43,
+      "completion_too_long": 3,
+      "boundary_mismatch": 0
+    },
+    "safety_val_filtering": {
+      "raw_rows": 2312,
+      "malformed_or_mismatch": 2,
+      "duplicate_prompt": 0,
+      "prompt_too_long": 2,
+      "completion_too_long": 1,
+      "boundary_mismatch": 0
+    },
+    "train_prompt_tokens": {
+      "count": 4200,
+      "min": 56,
+      "p50": 108.0,
+      "p90": 272.0,
+      "p95": 342.0,
+      "p99": 456.0,
+      "max": 512,
+      "mean": 141.1
+    },
+    "train_chosen_tokens": {
+      "count": 4200,
+      "min": 2,
+      "p50": 34.0,
+      "p90": 89.0,
+      "p95": 106.0,
+      "p99": 160.0,
+      "max": 340,
+      "mean": 43.4
+    },
+    "train_rejected_tokens": {
+      "count": 4200,
+      "min": 2,
+      "p50": 42.0,
+      "p90": 136.1,
+      "p95": 204.0,
+      "p99": 291.0,
+      "max": 373,
+      "mean": 61.2
+    },
+    "val_prompt_tokens": {
+      "count": 300,
+      "min": 60,
+      "p50": 95.5,
+      "p90": 301.1,
+      "p95": 380.2,
+      "p99": 459.1,
+      "max": 480,
+      "mean": 146.8
+    },
+    "val_chosen_tokens": {
+      "count": 300,
+      "min": 3,
+      "p50": 43.0,
+      "p90": 88.1,
+      "p95": 112.1,
+      "p99": 164.5,
+      "max": 250,
+      "mean": 48.2
+    },
+    "val_rejected_tokens": {
+      "count": 300,
+      "min": 3,
+      "p50": 51.5,
+      "p90": 191.6,
+      "p95": 236.1,
+      "p99": 352.0,
+      "max": 365,
+      "mean": 76.8
+    }
+  }
+}

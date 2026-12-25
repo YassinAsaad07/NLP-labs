@@ -1,0 +1,12 @@
+{
+  "batch_size": 1,
+  "seq_len": 105,
+  "valid_tokens": 105,
+  "prompt_masked_tokens": 74,
+  "completion_unmasked_tokens": 31,
+  "masked_fraction": 0.7048,
+  "prompt_tail_preview": "|im_end|>\n<|im_start|>user\nWhat is the sum of all even numbers from 1 to 100 in Python?<|im_end|>\n<|im_start|>assistant\n",
+  "completion_head_preview": "```python\nsum = 0\nfor i in range(2,101,2):\n    sum += i\nprint(sum)\n```<|im_end|>",
+  "completion_tail_preview": "```python\nsum = 0\nfor i in range(2,101,2):\n    sum += i\nprint(sum)\n```<|im_end|>",
+  "ends_with_eos": true
+}
